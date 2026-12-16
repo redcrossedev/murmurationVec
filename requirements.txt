@@ -1,0 +1,5 @@
+pydantic
+fastapi
+uvicorn[standard]
+sentence_transformers
+gensim
